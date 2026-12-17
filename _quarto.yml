@@ -21,8 +21,9 @@ book:
     foreground: "#ffffff"
     pinned: true
     left:
-      - text: "⬅ Volver al Portal de Riesgo Colombia"
-        href: "https://portal-riesgo-colombia.ungrd.gov.co"
+      - icon: house-fill
+        href: index.qmd
+        aria-label: "Inicio de la ficha"
     right:
       - icon: diagram-3-fill
         href: "https://scr-ungrd.github.io/hub/"
