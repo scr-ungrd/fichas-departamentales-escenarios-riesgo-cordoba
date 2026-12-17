@@ -12,16 +12,27 @@ book:
   repo-url: https://github.com/scr-ungrd/fichas-departamentales-escenarios-riesgo-cordoba
   repo-actions: [source, issue]
   favicon: images/favicon.png
-  sidebar:
-    style: floating
-    collapse-level: 1
-    logo: images/portada-cordoba.jpg
-    tools:
+  # Barra superior institucional (azul UNGRD, mismo modelo de los demás sitios SCR)
+  navbar:
+    logo: images/logo-ungrd-blanco.svg
+    logo-alt: "UNGRD - Unidad Nacional para la Gestión del Riesgo de Desastres"
+    title: "Ficha departamental de Córdoba"
+    background: "#222d5d"
+    foreground: "#ffffff"
+    pinned: true
+    left:
+      - text: "⬅ Volver al Portal de Riesgo Colombia"
+        href: "https://portal-riesgo-colombia.ungrd.gov.co"
+    right:
       - icon: diagram-3-fill
         href: "https://scr-ungrd.github.io/hub/"
         aria-label: "HUB SCR — portal de proyectos"
         target: _blank
         rel: noopener noreferrer
+  sidebar:
+    style: floating
+    collapse-level: 1
+    logo: images/portada-cordoba.jpg
   chapters:
     - index.qmd
     - 00_legal.qmd
@@ -49,6 +60,7 @@ crossref:
 
 format:
   html:
+    css: navbar-scr.css
     theme:
       - cosmo
       - custom.scss
@@ -56,10 +68,3 @@ format:
     number-sections: false
     include-in-header:
       - caption-bold.html
-
-# AQUÍ SE CONFIGURA EL ENLACE AL PORTAL GLOBAL
-website:
-  navbar:
-    left:
-      - text: "⬅ Volver al Portal de Riesgo Colombia"
-        href: "https://portal-riesgo-colombia.ungrd.gov.co"
